@@ -162,7 +162,7 @@ the effective use of artificial intelligence.
 
 ## 🔗 Project Repository
 
-[View AI Guru on GitHub]([https://github.com/omtmg2061-debug/StudyAI](https://ai-guru-class.vercel.app/))
+[View AI Guru on GitHub](https://ai-guru-class.vercel.app/)
 
 ---
 
